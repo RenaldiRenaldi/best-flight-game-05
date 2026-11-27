@@ -1,5 +1,7 @@
 out/
 out_check/
+out_fix_root*/
+bundles/
 node_modules/
 .DS_Store
 Thumbs.db
